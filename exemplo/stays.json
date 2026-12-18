@@ -1,0 +1,32 @@
+{
+  "stays": [
+    {
+      "place": "Porto",
+      "nights": 14,
+      "nightly": 55,
+      "mode": "train",
+      "km": 310
+    },
+    {
+      "place": "Coimbra",
+      "nights": 10,
+      "nightly": 42,
+      "mode": "train",
+      "km": 120
+    },
+    {
+      "place": "Évora",
+      "nights": 7,
+      "nightly": 48,
+      "mode": "bus",
+      "km": 210
+    },
+    {
+      "place": "Sintra",
+      "nights": 5,
+      "nightly": 65,
+      "mode": "bike",
+      "km": 45
+    }
+  ]
+}
