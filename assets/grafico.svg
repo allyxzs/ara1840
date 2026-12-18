@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="254" viewBox="0 0 760 254"><rect width="760" height="254" fill="#070b14"/><text x="24" y="34" fill="#a3e635" font-size="20" font-weight="bold">Nights per stay (demo)</text>
+<text x="24" y="78" fill="#dbeafe" font-size="15">Porto</text><rect x="230" y="56" width="460.0" height="34" rx="9" fill="#a3e635"/><text x="698.0" y="78" fill="#e8eef7" font-size="15">14.00</text>
+<text x="24" y="124" fill="#dbeafe" font-size="15">Coimbra</text><rect x="230" y="102" width="328.6" height="34" rx="9" fill="#a3e635"/><text x="566.6" y="124" fill="#e8eef7" font-size="15">10.00</text>
+<text x="24" y="170" fill="#dbeafe" font-size="15">Évora</text><rect x="230" y="148" width="230.0" height="34" rx="9" fill="#a3e635"/><text x="468.0" y="170" fill="#e8eef7" font-size="15">7.00</text>
+<text x="24" y="216" fill="#dbeafe" font-size="15">Sintra</text><rect x="230" y="194" width="164.3" height="34" rx="9" fill="#a3e635"/><text x="402.3" y="216" fill="#e8eef7" font-size="15">5.00</text>
+</svg>
